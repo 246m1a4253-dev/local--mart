@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local Mart | Futuristic Hyper-Local Commerce</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<!-- ===== LOGIN INTERFACE ===== -->
+<section id="auth-section" class="centered">
+    <div class="glass-card">
+        <h1>🛍 LOCAL MART</h1>
+        <p>Access Your Hyper-Local Network</p>
+
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+
+        <button id="loginBtn">Access Portal</button>
+        <p id="auth-msg"></p>
+    </div>
+</section>
+
+<!-- ===== DASHBOARD ===== -->
+<section id="dashboard" class="hidden">
+
+    <header>
+        <h2>Local Grid</h2>
+        <div class="filters">
+            <button onclick="loadItems('essentials')">Daily Essentials</button>
+            <button onclick="loadItems('services')">Local Services</button>
+        </div>
+    </header>
+
+    <div id="grid" class="grid"></div>
+
+</section>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
